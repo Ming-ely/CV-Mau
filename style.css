@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #e6f2ff 0%, #f9fbff 100%);
+  color: #222;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.cv-wrapper {
+  display: flex;
+  max-width: 1100px;
+  width: 100%;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 35%;
+  background: linear-gradient(160deg, #417ed9, #0099ff);
+  color: #fff;
+  padding: 35px 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.profile {
+  text-align: center;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.avatar:hover {
+  transform: scale(1.05);
+}
+
+.profile h1 {
+  font-size: 1.6rem;
+}
+
+.position {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.box h2 {
+  font-size: 1.05rem;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 4px;
+  margin-bottom: 8px;
+}
+
+ul {
+  list-style: none;
+  margin-top: 5px;
+}
+
+li {
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Content area */
+.content {
+  width: 65%;
+  padding: 40px;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.section h2 {
+  font-size: 1.3rem;
+  color: #007bff;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.section h2::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background: #007bff;
+  border-radius: 2px;
+}
+
+.card {
+  background: #f8faff;
+  border: 1px solid #e6ecf5;
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  background: #e8f1ff;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.15);
+}
+
+.card h3 {
+  color: #222;
+  font-size: 1.05rem;
+}
+
+.card span {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.card ul {
+  list-style: disc;
+  margin-left: 20px;
+  margin-top: 8px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cv-wrapper {
+    flex-direction: column;
+  }
+
+  .sidebar, .content {
+    width: 100%;
+  }
+
+  .content {
+    padding: 25px;
+  }
+}
+/* --- KHUNG BO TRÒN CHO CÁC BOX TRONG CỘT TRÁI --- */
+.box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 15px 18px;
+  border-radius: 14px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 3px 10px rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.box:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-3px);
+}
+
+/* Tiêu đề trong box */
+.box h2 {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 4px;
+}
+
+/* Nội dung trong box */
+.box ul li,
+.box p {
+  font-size: 0.93rem;
+  line-height: 1.5;
+  color: #f0f8ff;
+}
+
+/* Tăng khoảng cách giữa các box */
+.sidebar .box + .box {
+  margin-top: 10px;
+}
